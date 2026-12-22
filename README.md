@@ -248,6 +248,7 @@ Textual reasoning and generated visual states alternate: `s_t = G(r_t)`, `r_{t+1
 
 | Model | Paper | Venue | arXiv | Project |
 |---|---|---|---|---|
+| `Ψ-0.6` | Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model | 2026 | [2610.32177](https://arxiv.org/abs/2610.32177) | [Project](https://github.com/neuroailab/psi-0.6) |
 | `DuoGen` | DuoGen: Towards Autonomous Interleaved Multimodal Generation | CVPR 2026 | - | - |
 | `BAGEL` | Emerging Properties in Unified Multimodal Pretraining | 2025 | [2505.14683](https://arxiv.org/abs/2505.14683) | [Code](https://github.com/ByteDance-Seed/BAGEL) |
 | `Emu3` | Emu3: Next-Token Prediction is All You Need | 2024 | [2409.18869](https://arxiv.org/abs/2409.18869) | - |
